@@ -1,0 +1,386 @@
+{
+  "entrypoint": "index.html",
+  "edition": "public",
+  "files": {
+    "LICENSE-SCOPE.md": {
+      "sha256": "079e97c4c3efc3c7489f4a0566b0f924af017907fa9741ac64e6c2daa550fa8c",
+      "bytes": 630
+    },
+    "index.html": {
+      "sha256": "6537e6072f26a81c8e15f4933d0d3309e6fa0d64d51ecaf64bde4449fe161c4c",
+      "bytes": 24218567
+    },
+    "build.py": {
+      "sha256": "f4c787f9820e29d5ffbe137df5a64c28aad6c1c64082208ee3eaed765dd4b0b6",
+      "bytes": 1674
+    },
+    "Superconductivity-Speaker-Script.pdf": {
+      "sha256": "4d929b2e84b39d2219e7fccbc8e0042ba168fa84f894b7adbbdf9a6d463028be",
+      "bytes": 911850
+    },
+    "README.md": {
+      "sha256": "a4c1ef3bee6333f47242e313258c783c0e1fb0b48b2e1d27a9121dae8c3645d9",
+      "bytes": 2482
+    },
+    "package_public.py": {
+      "sha256": "9a059fbe2223cba5cf51aedd01e993a4bc62db83e3f9e9d1fa7b2bf5d3258092",
+      "bytes": 1696
+    },
+    "LICENSE": {
+      "sha256": "5278b11de84eb201c12120a4eaad8dcb6fb8f536c44bdba28e90215c07107d49",
+      "bytes": 1098
+    },
+    "CHANGELOG.md": {
+      "sha256": "51551782d2464c23da744fd7afd48317811252ce389067b1d034d26b7ad7fbbf",
+      "bytes": 262
+    },
+    "package.json": {
+      "sha256": "1239d4d885dcad42201a27ed9324f8f0f760b78700d8db9ced39a511cffe7eae",
+      "bytes": 18
+    },
+    "SECURITY.md": {
+      "sha256": "9b452fe8df483159127dc92e27b2b6c5d91f4c2ca3f3828a9ab89527909b0eb4",
+      "bytes": 375
+    },
+    ".gitignore": {
+      "sha256": "f97203018468187aa249beb918c5ca9b459ed10f865aa66f721b26f9bab65d31",
+      "bytes": 184
+    },
+    "AGENTS.md": {
+      "sha256": "527d1c9be069769eeb5d7ef3c9674bef0f2f9372ac6ff18eda404819da805e0e",
+      "bytes": 474
+    },
+    "CONTRIBUTING.md": {
+      "sha256": "dc169b77219e8c4ee1d51e68669f43576e8b1142ae0da2ed4479af1b7b30df94",
+      "bytes": 411
+    },
+    "README.fa.md": {
+      "sha256": "03c18cca6ac11857dedd6c7e758ca37e4c217f9afa2ca545ea217c6a54d2cbca",
+      "bytes": 2053
+    },
+    "deps/stress-final.mjs": {
+      "sha256": "6a2f71d698c02ace645325d1c473a1f593f2965b34d51947aa2e3a76182fb688",
+      "bytes": 1976
+    },
+    "deps/release-entry-qa.mjs": {
+      "sha256": "6848bbcaa8b83d6ef62a59fd165448a53fcc5d7d3dcced9313b2f2505fc12072",
+      "bytes": 3351
+    },
+    "deps/accessibility.mjs": {
+      "sha256": "623c18cb64b4f4849e8c28a996a0f855897dd265a79d72728d5077d0e1e9cd86",
+      "bytes": 7812
+    },
+    "deps/mission-final.mjs": {
+      "sha256": "750a2551c1946579700add1e325233630072e73bcde71e806614ad80088c14d4",
+      "bytes": 4021
+    },
+    "deps/package.json": {
+      "sha256": "2bd21668e535df77f8717aa8686c75be0e0e55b729485edd3842053660334ef8",
+      "bytes": 482
+    },
+    "deps/speaker-pdf.mjs": {
+      "sha256": "3fd1739f12eaaf671fedcd9dc410915189cb0321690a9a1e9d51ac98a211679d",
+      "bytes": 6787
+    },
+    "deps/package-lock.json": {
+      "sha256": "36a697e639ced8fa2ce0f5d37f41d59f0e9cfe4103464d6e755d6bfe556a8b78",
+      "bytes": 16491
+    },
+    "deps/interactions.mjs": {
+      "sha256": "813c978a8b3e0a4a5c7883d8b23451f13fab25bb6e47db8d9889c6899290b867",
+      "bytes": 7605
+    },
+    "deps/motion-reduced.mjs": {
+      "sha256": "97ffb8ece7ffc1d0ee13cdef79c57afb2393f28027ccf61ef57e5387d90ea146",
+      "bytes": 2863
+    },
+    "deps/critical-audit.mjs": {
+      "sha256": "ec512c7e459817a3f76eda4afe75b352282fedfca0731901a52f09eaabbeeac6",
+      "bytes": 5040
+    },
+    "docs/QA.md": {
+      "sha256": "ca6652395737d0fd588bab934bfbe5b5c0cb3cbc34157c361b0d9d4fa03e2024",
+      "bytes": 673
+    },
+    "docs/ARCHITECTURE.md": {
+      "sha256": "26a213917750089b21adb05141ed2db32e2e26b206b4f6112f60774ccf53f177",
+      "bytes": 684
+    },
+    "docs/ROADMAP.md": {
+      "sha256": "df6b28f97711b1bb404b20f83caadd390282a745f11f9575a5aa35f809d8e6dd",
+      "bytes": 285
+    },
+    "docs/RELEASE-NOTES.md": {
+      "sha256": "246cbb259acf205fc4f98d1dc9a1ab5b1b3246ea2e033ae21539775967a9bb23",
+      "bytes": 329
+    },
+    "docs/PROJECT_STATUS.md": {
+      "sha256": "dec1a9ae7a9848993000787566ec51edecb364b017a5a1f496880c01e5933223",
+      "bytes": 402
+    },
+    "docs/ASSET-LICENSES.md": {
+      "sha256": "44ff8952613525edcaac54a31301710d516591fc709827e8173e2bbfd2ca376c",
+      "bytes": 1661
+    },
+    "src/lesson.js": {
+      "sha256": "5b950edca630f0f31db049a167fe772f947a1ee6831b5f492866daf8cfc23f5b",
+      "bytes": 87135
+    },
+    "src/models.mjs": {
+      "sha256": "3e1a6f4968db588886f36c91606db4037da812ef8aa2da48f7c0d24be9ceec37",
+      "bytes": 2412
+    },
+    "src/sources.js": {
+      "sha256": "60087482e199c17437bee606dbfa49a8c5a446c5bdc3850a55bc054b73dfb92a",
+      "bytes": 13686
+    },
+    "src/scenes.js": {
+      "sha256": "50f6448b2ba1448ad8377f4f4b3897e8d382b82624ad90fe1726df9f4cc67c1a",
+      "bytes": 69830
+    },
+    "src/graphics.js": {
+      "sha256": "aff5616886ebc027a52744539fcaef0cb4972e93c18c56bb426decb1beae34cc",
+      "bytes": 37824
+    },
+    "src/motion.js": {
+      "sha256": "ad4a2d685e2787b7b76db08ad3354d6f37f3e5bf8f42f73a8551a22a1af1a94f",
+      "bytes": 5674
+    },
+    "src/app.js": {
+      "sha256": "8425bc3c265938d30efa784336c1efe7350b50151da87d7ebb4f99ec359aabbc",
+      "bytes": 20431
+    },
+    "src/style.css": {
+      "sha256": "04d5250bf602fb9cd0d3d101d99dcca7854dcb81092f4e122a31eb86fe1d4a75",
+      "bytes": 45102
+    },
+    "src/extra-graphics.js": {
+      "sha256": "04607bf9b2ee25706e40c93a8abe75a09258060ab19db4dce4d65fdfc6474059",
+      "bytes": 12777
+    },
+    "src/shell.html": {
+      "sha256": "a592ae30ff82ba577cd1c0d6e08a49b13609f4ebed15150fd30788ed5d6efd27",
+      "bytes": 793
+    },
+    "cpp-verify/sc_reference.cpp": {
+      "sha256": "945e8810b0ec8ab42850701ce8d6acf022d35fe7aa9e2f8bec496be1372261e6",
+      "bytes": 979
+    },
+    "python/reference-check.py": {
+      "sha256": "d24c88b42d65875b17bbab16a9640215198e5757066899616fd24a42ca24bc39",
+      "bytes": 2895
+    },
+    "python/superconductor-motion.py": {
+      "sha256": "42886c8f62e0b2998b0fab9e83eb55734f2f2a6667cd12546dce500bbf7611b4",
+      "bytes": 16175
+    },
+    "tests/public-entry.json": {
+      "sha256": "a5149b75d2c5c13910942435c060f8dbf47008038945f226782a973de75a8882",
+      "bytes": 11323
+    },
+    "tests/models.mjs": {
+      "sha256": "fdbaec94252358da8f0e50fda1784bb6477b99dea61a0d513abe3d3f7b71c1aa",
+      "bytes": 2062
+    },
+    "tests/bidi.mjs": {
+      "sha256": "14af092a89e4afd6bc158d79f1cec2252016fd74d4c1e1ec02feeeccc44a191f",
+      "bytes": 847
+    },
+    "assets/superconducting-applications.webm": {
+      "sha256": "3676bd0c64b05a5ae206da0646ad8b58a2c23797362ba738d0caf01bc54d576c",
+      "bytes": 1160727
+    },
+    "assets/ornl-iter-wire.jpg": {
+      "sha256": "b3c4085e28a25966acc886ee0e73e360d2f7f5cecb0ab92a70c2f9ee07c2b6c8",
+      "bytes": 86246
+    },
+    "assets/bcs-gap-criticality-poster.jpg": {
+      "sha256": "2935fe96d599b5097b60d23b40947d872a4fbcdaa07751a214f1957011b3010c",
+      "bytes": 146449
+    },
+    "assets/nist-qubit-circuit.jpg": {
+      "sha256": "21c8d5ef22eb4082104df40e76f0ddf9da68519cff80d4b04b8d05fc3d476b03",
+      "bytes": 723473
+    },
+    "assets/meissner-vortex.webm": {
+      "sha256": "789121d1d6e8540e14b3351c20e2f65bbcfb0353b04c49b8e2dbb7a47141aaa3",
+      "bytes": 2892378
+    },
+    "assets/du2026-fig1-sem-bcd.png": {
+      "sha256": "17ff5f32da7991357e36199874e8531b0ad642b9df8832026240e8a692d7f5d0",
+      "bytes": 303207
+    },
+    "assets/mri-skyra-3t.jpg": {
+      "sha256": "22c2aacd078aa505e1f3b9ab09594e96c3e60a462065b8685fd7cd5719a8d736",
+      "bytes": 397315
+    },
+    "assets/README.md": {
+      "sha256": "b9feecfdb081867999d37e65c262d4a69649074d49789a493196f62d3258a544",
+      "bytes": 252
+    },
+    "assets/rebco-coated-conductor-poster.jpg": {
+      "sha256": "f0588a83f3fe5111724b621d20fcc2903796169f2f1b4a67652712be5ff952c4",
+      "bytes": 104052
+    },
+    "assets/iter-tf-cable-cutaway.jpg": {
+      "sha256": "b52fbe37e3600943c2fa30fe71ad074c1268a5bf08961b318e71e367c2d6181b",
+      "bytes": 564834
+    },
+    "assets/superconducting-applications-poster.jpg": {
+      "sha256": "73937dd813a827a583b8d738509fe84f1c1d12b0078f9df6ecd51c80d01cf246",
+      "bytes": 124522
+    },
+    "assets/superconductor-cover.jpg": {
+      "sha256": "19f8b1e8a7f01322cf2c98d2ef0cd9fe11d7b754b281c14c81cdb22d0a752c19",
+      "bytes": 309863
+    },
+    "assets/du2026-fig1.png": {
+      "sha256": "f63cb398ce88d3604696b1dfd27e027767d5fee4f231369fe7fff7972a0e1094",
+      "bytes": 994785
+    },
+    "assets/scmaglev-l0-test.jpg": {
+      "sha256": "ae529eadd09429d6330ae0fea3419075c0884fa382184a92a0d14fb7f101ea87",
+      "bytes": 476718
+    },
+    "assets/bcs-gap-criticality.webm": {
+      "sha256": "2b58698be0b278b34351bb1c5bb7fb33018029002c51f126b1eb3735a64b846b",
+      "bytes": 2982508
+    },
+    "assets/cuprate-levitation.jpg": {
+      "sha256": "65cdbebffe6b35a371e108be71f8d0f4b5e15fe48501c49f261b1e9b226f9430",
+      "bytes": 296762
+    },
+    "assets/du2026-fig2-field-c.png": {
+      "sha256": "f6e58b1ca577e2a3e4a64f0d4441c4e85536c23bf12ec3ae3a3469e9701eea14",
+      "bytes": 178765
+    },
+    "assets/du2026-fig2.png": {
+      "sha256": "cde74dbedb9ceacd67b14317e7d7043f0b46eeb397d8d09e1b3fb62854976ccd",
+      "bytes": 798784
+    },
+    "assets/zhou2026-fig3-stem.jpg": {
+      "sha256": "e888061c88ef5561903d0c3d315d7dd9c280fa3f2c9d1f1c41f7e00c7d24e089",
+      "bytes": 526260
+    },
+    "assets/onnes-1911-original-curve.png": {
+      "sha256": "694c45028a5a5cc1e19ff9808d919800fed719c3f21fd9b15b93786a1d411d97",
+      "bytes": 19689
+    },
+    "assets/du2026-fig2-longevity-f.png": {
+      "sha256": "07e49438adc07ae33050c5220af249e080394474cf23323feb5d4139d1f52efe",
+      "bytes": 160430
+    },
+    "assets/du2026-fig2-s1-a.png": {
+      "sha256": "a45088141a875f6ead8b16630a13ecf038cd2fdb0ea0d6b5a7898e6068c60e52",
+      "bytes": 154566
+    },
+    "assets/iseult-2026-fig6.jpg": {
+      "sha256": "1c41b21074cfa4d112093c2f7202cbee6e59a150b942ac1109bca4b02247de8a",
+      "bytes": 243835
+    },
+    "assets/nist-tenvolt-chip.jpg": {
+      "sha256": "90b38357b0a08aafcc8adc872d22779adc2a2ce6d7fe13b93f78fb2da3c02d0c",
+      "bytes": 501016
+    },
+    "assets/lhc-magnet-cross-sections.jpg": {
+      "sha256": "3e661c1ff81322b59151e63cefb0ec92e450d6e164275cd511cd49f20e36fb64",
+      "bytes": 430191
+    },
+    "assets/meissner-vortex-poster.jpg": {
+      "sha256": "f4082398b63ad146ace123cbd00253d6c8607219b6405ad8350071443565a3a1",
+      "bytes": 124205
+    },
+    "assets/rebco-coated-conductor.webm": {
+      "sha256": "0e232f62a063e2a377b0794086980eb41311b3e10a6315817a680cd5aa2e7a68",
+      "bytes": 1423059
+    },
+    "assets/du2026-fig1-before-after-ef.png": {
+      "sha256": "2081a28b400051cc1fffec41db8c1225a073fe2402ee3ca8d8d02968578fbf9f",
+      "bytes": 425429
+    },
+    "assets/nist-josephson-chip.jpg": {
+      "sha256": "a7f4a8c2fec159b9964352b335cf7c02c5eee5622da4cd8a1034595e91f5507f",
+      "bytes": 472197
+    },
+    "scripts/verify_release.py": {
+      "sha256": "acac71657d2966149d2c004388ec59a45826d437e680a0aa1784bc66d3588b21",
+      "bytes": 1302
+    },
+    "references/README.md": {
+      "sha256": "05b59db73b13ca181b4694fc013cdb877d943dc4ac85447e00b507de1d483fa1",
+      "bytes": 298
+    },
+    "docs/media/cover.jpg": {
+      "sha256": "4030b180f30a1905b728b76763e5ee378a32919934d4816506890af75228b7c3",
+      "bytes": 127107
+    },
+    "docs/media/meissner.jpg": {
+      "sha256": "2db2b503d32feb77b8d3005623ebe26f670b3b65788403d44e38cb1a28094b8e",
+      "bytes": 133426
+    },
+    "docs/media/bcs-gap.jpg": {
+      "sha256": "70d48ce499ee6bdbf04de9ea31dc8d09ccd4a62e0361769c084f76c7f14d724b",
+      "bytes": 130758
+    },
+    "docs/media/hydride-evidence.jpg": {
+      "sha256": "04f5bb2e9b1e73a5faf1a61027f8e2e46a445c8b322fac3e258d3de89e86236d",
+      "bytes": 148390
+    },
+    "docs/media/levitation-transit.jpg": {
+      "sha256": "63650d6a89b920f31052c2bf787e8a61d5591f3c326ad4503e70b3ca6b42ca5b",
+      "bytes": 144324
+    },
+    "docs/media/mission.jpg": {
+      "sha256": "c5122b01626fe5abf5907de2e9fdbe7d1c6d2edc435c56b7c852d3d175215d78",
+      "bytes": 140989
+    },
+    "docs/media/rebco-stack.jpg": {
+      "sha256": "911b8197dc3734b0967ec9510e8d6385d91555b037510ac558ddcb97275ed43a",
+      "bytes": 141637
+    },
+    ".github/workflows/ci.yml": {
+      "sha256": "cfb41b36c534034e19a41ca1d2ba8128d76371d5e1e6f8b8f47b385e24fafaf3",
+      "bytes": 555
+    },
+    "python/root-motion/sc-motion.js": {
+      "sha256": "d52490576a106ca62327c676be341ede9cd56df2aa4de4ea0749e68e1e5a2ea9",
+      "bytes": 21583
+    },
+    "python/root-motion/render-sc.mjs": {
+      "sha256": "601fc56df2f71e15f0a7501b95dc4bbde33d5cb6dc9aa05344606d3be91f0abc",
+      "bytes": 6909
+    },
+    "python/root-motion/verify-sc-motion.log": {
+      "sha256": "1efd5dfe52d1f25173c81bd94616d812999bf7c87e3127b03fb6e478666fe5f5",
+      "bytes": 740
+    },
+    "python/root-motion/sc-numeric.json": {
+      "sha256": "f534952e748914cade7ac5afed524c89cf5c90a22408ed2a76aed6058a570488",
+      "bytes": 18182
+    },
+    "python/root-motion/verify-sc-motion.py": {
+      "sha256": "7d2f5752a5f933453adc37aba5f76fbb42b55d30b965739d8b69af96f8834dc2",
+      "bytes": 4466
+    },
+    "assets/fonts/OFL-Vazirmatn.txt": {
+      "sha256": "17e355067c8284f47743a1ee3b1ef7ff684ff0601eda357f9353b10b3016ab31",
+      "bytes": 4391
+    },
+    "assets/fonts/BarlowCondensed-Bold.ttf": {
+      "sha256": "415b7b23a7f3718e8f4aff253f191f56210ec4f964160a3d0f54834c3ea6912c",
+      "bytes": 104316
+    },
+    "assets/fonts/OFL-BarlowCondensed.txt": {
+      "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+      "bytes": 4377
+    },
+    "assets/fonts/Vazirmatn.ttf": {
+      "sha256": "696249a2c74b39ffdef55de4df2809c5b639d3ff80d618d8160a095d2fd49dca",
+      "bytes": 241328
+    },
+    "assets/documentary/manifest.json": {
+      "sha256": "613ca5ccc9d493ee001921323a9612ed0f1bf3b9b0cd0b8fb8d1c84ca8582a09",
+      "bytes": 12938
+    }
+  }
+}

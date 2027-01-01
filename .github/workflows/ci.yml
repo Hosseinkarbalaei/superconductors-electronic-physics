@@ -1,0 +1,19 @@
+name: Scientific checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy
+      - run: node tests/models.mjs
+      - run: python python/reference-check.py
+      - run: g++ -std=c++17 -O2 cpp-verify/sc_reference.cpp -o /tmp/sc-reference && /tmp/sc-reference

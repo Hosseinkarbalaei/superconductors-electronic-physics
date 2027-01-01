@@ -1,0 +1,25 @@
+{
+  "cutoff_ktc": 80.0,
+  "coupling": 0.22184461339264147,
+  "delta0_ktc": 1.764091385367825,
+  "ratio_2delta0_ktc": 3.52818277073565,
+  "T_c_example_K": 10,
+  "delta0_meV": 1.520176337259361,
+  "flux_quantum_Wb": 2.0678338484619295e-15,
+  "vortex_examples": {
+    "0.1": {
+      "density_per_um2": 48.35978484169836,
+      "spacing_nm": 154.52277690029484
+    },
+    "0.35": {
+      "density_per_um2": 169.25924694594426,
+      "spacing_nm": 82.59589851625857
+    }
+  },
+  "checks": 13514,
+  "residual_gap_midpoint": 1.2789769243681803e-12,
+  "fieldline_tangent_error": 2.0330698347059695e-08,
+  "max_divergence_fd": 2.0209534046244926e-10,
+  "max_B_surface_normal": 6.544246477004438e-16,
+  "london_ode_residual": 3.295696815452942e-08
+}
