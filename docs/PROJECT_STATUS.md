@@ -1,0 +1,2 @@
+# Project status
+Superconductivity | When Matter Becomes Coherent. Independent educational electronic-physics presentation, from field and phase coherence to materials, measured contemporary research, quantum electronics and applications. 69 slides,70 references,22 3D scenes,22 sweeps,6 virtual-lab tasks,4 original clips. Release v0.1.0 is public-safe and separate from the private accepted edition.

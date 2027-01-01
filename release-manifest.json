@@ -1,0 +1,17 @@
+{
+  "tag": "v0.1.0",
+  "edition": "public",
+  "archives": {
+    "Superconductivity-Public-Offline.zip": {
+      "bytes": 18439440,
+      "sha256": "da20191751eb6a97d5004f39d7d705f80849b06e4bf40aba36cb01a8ff82cd4d",
+      "url": "https://github.com/Hosseinkarbalaei/superconductors-electronic-physics/releases/download/v0.1.0/Superconductivity-Public-Offline.zip"
+    },
+    "Superconductivity-Public-Source.zip": {
+      "bytes": 36223236,
+      "sha256": "70bcce39df7edcbc1cdc1cf2737b0a9754061ea67d1be69ce8a49669e8385fab",
+      "url": "https://github.com/Hosseinkarbalaei/superconductors-electronic-physics/releases/download/v0.1.0/Superconductivity-Public-Source.zip"
+    }
+  },
+  "offline_html_sha256": "6537e6072f26a81c8e15f4933d0d3309e6fa0d64d51ecaf64bde4449fe161c4c"
+}

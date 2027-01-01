@@ -1,0 +1,10 @@
+node_modules/
+deps/node_modules/
+__pycache__/
+*.pyc
+app.bundle.js
+src/embedded.js
+speaker-measure.html
+speaker-print.html
+Superconductivity-Quantum-Matter.html
+cpp-verify/sc_reference
